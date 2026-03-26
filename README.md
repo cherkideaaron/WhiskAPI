@@ -1,0 +1,2 @@
+# WhiskAPI
+WhiskAPI is a lightweight backend service that converts text-based prompts into generated images at scale.  It accepts a .txt file containing multiple prompts, processes each entry through automated browser workflows using Playwright, and returns the generated images to the client.  Designed for automation, prototyping, and creative pipelines, WhiskAPI acts as a bridge between raw prompt data and visual output.
